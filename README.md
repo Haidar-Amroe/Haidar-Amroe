@@ -1,4 +1,4 @@
-<h1 align="center">Halo, saya Haidar! 👋</h1>
+<h1 align="center">Halo, aku Haidar! 👋</h1>
 
 <p align="center">
   <img src="https://media1.tenor.com/m/c0pj6kCi6vwAAAAC/saber-artoria-pendragon.gif" alt="Saber Artoria Pendragon duduk di atas boneka singa" width="498" />
@@ -9,13 +9,13 @@ Saya mahasiswa Informatika di Universitas Sebelas Maret (UNS). Saya suka belajar
 [![Portofolio](https://img.shields.io/badge/Portofolio-1D4ED8?style=for-the-badge&logo=vercel&logoColor=white)](https://haidar-amroe-portofolio.vercel.app/)
 [![Email](https://img.shields.io/badge/Email-374151?style=for-the-badge&logo=gmail&logoColor=white)](mailto:haidaramroe71@gmail.com)
 
-## Proyek pilihan
+## My Projects
 
 - **[Tasktics](https://github.com/Haidar-Amroe/tasktics)** · Game JavaFX yang mengubah tugas yang selesai menjadi sumber daya untuk membangun pertahanan.
 - **[VCT Pacific 2026 Database Mockup](https://github.com/Haidar-Amroe/VCT-Pacific-2026-Database-Mockup)** · Simulasi basis data turnamen VALORANT di MySQL, dari validasi susunan pemain hingga klasemen.
 - **[FATISDA Medical Center v2.0](https://github.com/Haidar-Amroe/FATISDA-MEDICAL-CENTER-v2.0)** · Program C untuk mengelola data pasien dengan linked list, pencarian rekursif, dan penyimpanan ke file.
 
-## Teknologi
+## Tech
 
 ![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white)
@@ -26,7 +26,7 @@ Saya mahasiswa Informatika di Universitas Sebelas Maret (UNS). Saya suka belajar
 
 Saya juga sedang mengeksplorasi pengembangan web full-stack lewat [NEXUS PC Command Center](https://github.com/Haidar-Amroe/nexus-command-center), dengan React, TypeScript, dan Tailwind CSS di sisi frontend serta Express dan SQLite di sisi backend.
 
-## Aktivitas GitHub
+## GitHub Activity
 
 <p align="center">
   <picture>
